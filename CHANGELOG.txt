@@ -1,3 +1,10 @@
+Cumshot NG - SexLab P+ 2.4
+- One archive for SexLab P+ 2.18 and 2.19 (the running version is detected at run time).
+- CumshotSL.esp: removed a stale script property (AnimSlots) from the SexLab addon quest. The script has no such
+  property, so it only caused a Papyrus warning on every game start.
+- Version numbers now follow the mod page (2.1, 2.2, 2.3, 2.4). The older entries below use the internal numbers:
+  1.1.0 = page version 2.3, 1.2.0 = page version "2.3 for SexLab P+ 2.19".
+
 Cumshot NG - SexLab P+ 1.2.0
 - Works with SexLab P+ 2.18 and 2.19. The running version is detected on every call
   (SKSE.GetPluginVersion("SexLabUtil") >= 34799616 = 2.19.0).

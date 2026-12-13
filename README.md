@@ -7,7 +7,8 @@ only in the release.
 
 Mod page: https://dwemermods.com/mods/4266
 
-Version 1.2.0 works with SexLab P+ 2.18 and 2.19 (the running version is detected at run time); see `CHANGELOG.txt`.
+Version 2.4 works with SexLab P+ 2.18 and 2.19 (the running version is detected at run time); see `CHANGELOG.txt`.
+Version numbers follow the mod page; older changelog entries use the internal numbers 1.1.0 / 1.2.0.
 
 ## Contents
 
